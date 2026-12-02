@@ -1,0 +1,47 @@
+:root {
+    --card-bg: #fff;
+    --text: #66565e;
+    --text-h: #33252d;
+    --bg: #fffaf7;
+    --border: #eaded7;
+    --accent: #a43d64;
+    --shadow:
+        rgba(72, 40, 52, 0.08) 0 12px 28px;
+
+    --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+    --heading: Georgia, 'Times New Roman', serif;
+
+    font: 16px/1.55 var(--sans);
+    letter-spacing: 0;
+    color-scheme: light;
+    color: var(--text);
+    background: var(--bg);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--bg);
+}
+
+#root {
+    width: 100%;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading);
+    font-weight: 700;
+    color: var(--text-h);
+}
+
+p {
+    margin: 0;
+}

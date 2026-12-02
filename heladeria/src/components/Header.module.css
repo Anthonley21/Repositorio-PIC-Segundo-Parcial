@@ -1,0 +1,19 @@
+.header {
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem clamp(1.25rem, 5vw, 5rem);
+  background: linear-gradient(135deg, #5b3142, #8a425f);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 6px 24px rgb(91 49 66 / 12%);
+}
+
+.title {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.35rem, 5vw, 4.25rem);
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}

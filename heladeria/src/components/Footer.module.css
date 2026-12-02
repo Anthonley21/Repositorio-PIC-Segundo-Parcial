@@ -1,0 +1,13 @@
+.footer {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem clamp(1.25rem, 5vw, 5rem);
+  color: #fff8f5;
+  background: #513447;
+}
+
+.text {
+  font-size: 0.9rem;
+}

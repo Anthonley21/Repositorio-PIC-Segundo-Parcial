@@ -1,0 +1,9 @@
+.app {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 100svh;
+  background:
+    radial-gradient(circle at 12% 18%, rgb(255 226 231 / 55%), transparent 24rem),
+    linear-gradient(180deg, #fffaf7 0%, #fff 100%);
+}
